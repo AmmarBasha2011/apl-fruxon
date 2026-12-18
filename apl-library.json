@@ -1,0 +1,20 @@
+{
+  "name": "fruxon",
+  "package": "fruxon",
+  "version": "1.0.0",
+  "title": "مكتبة fruxon للغة APL",
+  "description": "مكتبة fruxon للغة APL. كلمات عربية للغة APL تلف حزمة fruxon.",
+  "entry": "fruxon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fruxon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fruxon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fruxon"
+}
